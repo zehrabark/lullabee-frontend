@@ -1,1 +1,76 @@
-{}
+{
+  "faqs": [
+    {
+      "id": "1",
+      "category": "anne",
+      "question": "Doğum sonrası yorgunluk normal mi?",
+      "answer": "Evet, doğumdan sonra vücut toparlanma sürecine girer."
+    },
+    {
+      "id": "2",
+      "category": "anne",
+      "question": "Lohusalıkta duygusal değişimler olur mu?",
+      "answer": "Hormonal değişiklikler nedeniyle olabilir."
+    },
+    {
+      "id": "3",
+      "category": "bebek",
+      "question": "Gaz sancısı ne zaman geçer?",
+      "answer": "Genellikle ilk 3-4 ayda azalır."
+    },
+    {
+      "id": "4",
+      "category": "bebek",
+      "question": "Bebek kaç saat uyumalı?",
+      "answer": "Yaşa göre değişmekle birlikte günde 14-17 saat uyuyabilir."
+    },
+    {
+      "id": "5",
+      "category": "cocuk",
+      "question": "Tuvalet eğitimi ne zaman başlamalı?",
+      "answer": "Genellikle 2-3 yaş arası uygundur."
+    },
+    {
+      "id": "6",
+      "category": "cocuk",
+      "question": "Ekran süresi ne kadar olmalı?",
+      "answer": "Uzmanlar günde 1 saati geçmemesini önerir."
+    },
+    {
+      "id": "7",
+      "category": "baba",
+      "question": "Baba bebeğe nasıl destek olabilir?",
+      "answer": "Anneye yardımcı olmak ve bebekle zaman geçirmek önemlidir."
+    },
+    {
+      "id": "8",
+      "category": "baba",
+      "question": "Baba doğum sonrası süreçte ne yapmalı?",
+      "answer": "Duygusal ve fiziksel destek sağlamalıdır."
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "category": "Bebek",
+      "question": "Bebek kaç saatte bir uyanır?",
+      "answered": true,
+      "answer": "Yeni doğan bebekler genellikle 2-3 saatte bir uyanır."
+    },
+    {
+      "id": "3c26",
+      "name": "helin ",
+      "category": "Bebek",
+      "question": "bebeğin karnı ağrıyor neden?",
+      "createdAt": "2025-12-17T15:19:16.111Z"
+    },
+    {
+      "id": "91bd",
+      "name": "şeyma",
+      "category": "Anne",
+      "question": "çocuğum okula gitmiyor neden?",
+      "createdAt": "2025-12-20T14:06:58.582Z",
+      "isOwner": true
+    }
+  ]
+}

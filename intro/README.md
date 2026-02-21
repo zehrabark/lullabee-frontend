@@ -1,70 +1,39 @@
-# Getting Started with Create React App
+*HAZIRLAYANLAR*
+Zehra BARK 24010207012
+Şeyma BOZKURT 23010211006
+Helin ÖZTÜRK 23010208042
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+*PROJE ADI VE KONUSU*
+Proje Adı: LULLLABEE
 
-## Available Scripts
+Proje Konusu:Lullabee, anne, baba ve ebeveyn adaylarının çocuk gelişimi, bebek bakımı ve aile içi konular hakkında güvenilir bilgiye kolayca ulaşabilmesi için geliştirilmiş bir web platformudur.Bu platform, ebeveynlerin akıllarına takılan soruları anonim veya isimli olarak sorabilmelerini sağlar ve daha önce sorulmuş soruları inceleyerek bilgi edinmelerine yardımcı olur.
 
-In the project directory, you can run:
+*KULLANILAN COMPONENT'LER* 
+Bilgilendirme:LULLABEE Projesinde React component yapısı kullanılarak sayfa ve içerikler parçalara ayrılmıştır.Her component, belirli bir sayfa veya işlevi temsil edecek şekilde ihtiyaca göre oluşturulmuştur.
 
-### `npm start`
+LULLABEE'nin Ana Component’leri;
+-Navbar.js:uygulamanın en üst kısmında yer alan ve kullanıcıların site içinde gezinmesini sağlayan ana navigasyon bileşenidir. Sayfa geçişleri, React state yapısı kullanılarak activePage değişkeni üzerinden kontrol edilir. Bu sayede kullanıcı herhangi bir sayfaya tıkladığında, uygulama yenilenmeden ilgili içerik ekranda gösterilir. Navbar içerisinde uygulamanın logosu ve ismi, farklı sayfalara yönlendiren menü bağlantıları ile kullanıcıların kolayca soru sorabilmesi için tasarlanan “Soru Sor” butonu bulunmaktadır. Aynı zamanda mobil uyumluluk göz önünde bulundurularak, küçük ekranlarda açılıp kapanabilen bir menü yapısı kullanılmıştır.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+-Foter.js: Tüm sayfalarda sabit olarak yer alan alt bilgi alanıdır. Sayfa linkleri ve telif bilgileri burada bulunmaktadır.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+-About.js: Projenin amacı, misyonu ve vizyonu hakkında bilgi verir.
 
-### `npm test`
+-Faq.js: Sık sorulan soruları kategorilere ayırarak accordion yapısı ile kullanıcıya sunar.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+-AskForm.js: kullanıcıların anne, bebek, çocuk ve baba kategorilerinde sorularını iletebildiği form alanını içerir. Bu component içinde form alanlarının kontrolü (zorunlu alanlar, boş bırakılmaması gereken kısımlar), sorunun gönderilmesi, başarı ve hata mesajlarının gösterilmesi yapılır. Ayrıca daha önce sorulmuş sorular liste halinde kullanıcıya sunulur ve kullanıcıya ait soruların silinmesi gibi temel işlemler de bu component üzerinden yönetilir.
 
-### `npm run build`
+LULLABEE Kategori Component’leri;
+-Baby.js/Child.js/ Father.js / Mother.js: İçerikler, kullanıcıların ihtiyaçlarına daha hızlı ve doğru şekilde ulaşabilmesi amacıyla anne, baba, bebek ve çocuk olmak üzere farklı kullanıcı gruplarına göre ayrılmıştır. Her bir component, kendi hedef kitlesine özel olarak hazırlanmış bilgilendirme kartları ve bu kartlara bağlı modal yapılar içermektedir. Bu yapı sayesinde kullanıcılar, kendileriyle ilgili konulara daha kolay odaklanabilmekte ve aradıkları bilgilere sade bir arayüz üzerinden ulaşabilmektedir. Yapılan bu ayrım, hem bilgi karmaşasını azaltmakta hem de kullanıcı deneyimini daha anlaşılır ve erişilebilir hale getirmektedir.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+*PROJENİN KISA ÇALIŞMA MANTIĞI*
+Bu proje, React kullanılarak geliştirilen tek sayfalı (SPA – Single Page Application) bir web uygulamasıdır. Uygulamada sayfa yenilemesi olmadan, kullanıcı etkileşimlerine göre içerik değişimi sağlanmaktadır. 
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Uygulamanın genel akışı, App component’i içinde tutulan activePage state’i üzerinden yönetilmektedir. Kullanıcı navbar üzerinden bir menüye tıkladığında, ilgili sayfa bilgisi activePage değişkenine aktarılır ve bu değere göre uygun component ekranda gösterilir. Böylece klasik sayfa geçişleri yerine dinamik içerik yönetimi sağlanır.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Kullanıcılar ana sayfada proje hakkında genel bir mesaj ile karşılanır. Navbar üzerinden Hakkında, Bebek, Çocuk, Anne, Baba, Sık Sorulanlar ve Soru Sor bölümlerine geçiş yapabilir. Her bölüm kendi component’i içerisinde, belirli bir kullanıcı kitlesine yönelik içerikler sunar.
 
-### `npm run eject`
+“Soru Sor” bölümünde kullanıcılar bir form aracılığıyla soru gönderebilir. Form alanında zorunlu alan kontrolleri yapılır ve eksik bilgi girildiğinde kullanıcı uyarılır. Gönderilen sorular JSON Server üzerinden saklanır ve aynı component içinde “Son Sorulan Sorular” alanında listelenir. Kullanıcıya ait sorular için silme işlemi de yine bu yapı üzerinden gerçekleştirilir. Bu sayede projede temel CRUD (listeleme, ekleme, silme) mantığı uygulanmış olur.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Bilgilendirme sayfalarında (Bebek, Çocuk, Anne, Baba) içerikler kart (Card) yapısı ile sunulur. Kartlar üzerinden açılan modal pencereler sayesinde kullanıcılar ek bilgilere yönlendirilir. Bu yapı, hem sade bir tasarım hem de kullanıcıyı yormayan bir bilgi sunumu sağlamaktadır.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Genel olarak proje, kullanıcıların kolayca bilgiye ulaşabildiği, soru sorabildiği ve farklı ebeveyn profillerine göre ayrılmış içerikleri rahatça inceleyebildiği bir destek platformu olarak tasarlanmıştır.
