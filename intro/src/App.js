@@ -13,11 +13,6 @@ import familyFoto from "./assets/familyFoto.jpeg";
 
 
 function App() {
-<<<<<<< HEAD
-  return (
-    <div>
-kkkkk
-=======
   const [activePage, setActivePage] = useState("home");
 
   return (
@@ -46,7 +41,6 @@ kkkkk
       </main>
 
       <Footer setActivePage={setActivePage} />
->>>>>>> f6a2329 (lullabee frontend)
     </div>
   );
 }
